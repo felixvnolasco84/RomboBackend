@@ -1,0 +1,6 @@
+@RomboBackend_HostAddress = http://localhost:5069
+
+GET {{RomboBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
